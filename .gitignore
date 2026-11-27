@@ -1,0 +1,6 @@
+.claude/
+memory/
+node_modules/
+.env
+*.log
+
